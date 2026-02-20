@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>language</key>
+    <string>ko</string>
+    <key>fallbackLanguage</key>
+    <string>auto</string>
+    <key>mixedLanguageEnabled</key>
+    <true/>
+    <key>englishDictionary</key>
+    <array/>
+    <key>englishRefineThreshold</key>
+    <real>0.08</real>
+    <key>maxRecordingSeconds</key>
+    <integer>30</integer>
+    <key>logLevel</key>
+    <string>info</string>
+</dict>
+</plist>

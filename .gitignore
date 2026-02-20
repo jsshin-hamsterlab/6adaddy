@@ -7,7 +7,7 @@
 # SwiftPM / build artifacts
 /.build
 /Packages
-/dist
+# dist 릴리즈 산출물은 저장소에 포함
 xcuserdata/
 DerivedData/
 .swiftpm/configuration/registries.json
