@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>6adaddyFnDictation</string>
+    <key>CFBundleIdentifier</key>
+    <string>so.6adaddy.local.6adaddyFnDictation</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>음성을 텍스트로 변환하기 위해 마이크 접근이 필요합니다.</string>
+</dict>
+</plist>
